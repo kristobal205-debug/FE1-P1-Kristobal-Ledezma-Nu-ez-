@@ -1,0 +1,7 @@
+1.- necesito que tenga una estroctura necesito que me agregreges un logo necesito que tambien le pueda agragrar una descripcion a la pagina.
+2.- la etapa inicial de la pagina nececito que tenga • nombre del evento,
+• descripción general,
+• una estructura básica (secciones),
+• una zona destacada (encabezado o presentación principal).
+3.-
+
