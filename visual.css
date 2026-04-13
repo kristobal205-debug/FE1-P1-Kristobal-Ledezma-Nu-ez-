@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f8ff; /* Fondo claro */
+    color: #333; /* Texto oscuro */
+}
+
+header {
+    background-color: #ff5733; /* Color llamativo */
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.logo-container {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.logo {
+    max-width: 100px;
+    height: auto;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+.tagline {
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+main {
+    padding: 20px;
+}
+
+.description, .highlight, .additional-info {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.description h2, .highlight h2, .additional-info h2 {
+    font-size: 1.8em;
+    color: #ff5733;
+}
+
+.description p, .highlight p, .additional-info p {
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #33c3ff; /* Botón llamativo */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #1a8cd8; /* Efecto hover */
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+}
