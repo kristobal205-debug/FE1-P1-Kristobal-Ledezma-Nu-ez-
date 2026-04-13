@@ -3,5 +3,48 @@
 • descripción general,
 • una estructura básica (secciones),
 • una zona destacada (encabezado o presentación principal).
-3.-
+3.-Incorporación de contenido
+Se requiere entregar más información para motivar la participación.
+Debes agregar nuevas secciones, por ejemplo:
+
+•
+actividades del evento,
+
+•
+beneficios de asistir,
+
+•
+invitados o expositores,
+
+•
+preguntas frecuentes,
+
+•
+inscripción o contacto.
+
+Adaptación a dispositivos móviles
+El sitio será revisado principalmente desde celulares.
+Debes:
+
+•
+adaptar el diseño a pantallas pequeñas,
+
+•
+asegurar que el contenido sea legible,
+
+•
+evitar problemas de visualización.
+
+Mejora final obligatoria
+Debes incorporar una sección de actividades destacadas utilizando tarjetas (cards).
+Cada tarjeta debe incluir:
+
+•
+nombre de la actividad,
+
+•
+breve descripción,
+
+•
+algún elemento visual (ícono o imagen).
 
